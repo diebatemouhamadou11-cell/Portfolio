@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - MOUHAMADOU LAMINE DIOLA DIEBATE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #1e1b4b 100%);
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+        }
+        .skill-item {
+            transition: all 0.3s ease;
+        }
+        .skill-item:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-gray-100">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-slate-900 shadow-lg shadow-blue-900/30 z-50 border-b border-blue-800/30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">PORTFOLIO</a>
+                </div>
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-blue-400 transition">Accueil</a>
+                    <a href="#about" class="text-gray-300 hover:text-blue-400 transition">À propos</a>
+                    <a href="#formation" class="text-gray-300 hover:text-blue-400 transition">Formation</a>
+                    <a href="#experience" class="text-gray-300 hover:text-blue-400 transition">Expériences</a>
+                    <a href="#skills" class="text-gray-300 hover:text-blue-400 transition">Compétences</a>
+                    <a href="#projects" class="text-gray-300 hover:text-blue-400 transition">Projets</a>
+                    <a href="#contact" class="text-gray-300 hover:text-blue-400 transition">Contact</a>
+                </div>
+                <!-- Bouton Menu Mobile -->
+                <button id="mobile-menu-btn" class="md:hidden p-2">
+                    <i class="fas fa-bars text-2xl text-gray-300"></i>
+                </button>
+            </div>
+            <!-- Menu Mobile -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4 space-y-2">
+                <a href="#home" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Accueil</a>
+                <a href="#about" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">À propos</a>
+                <a href="#formation" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Formation</a>
+                <a href="#experience" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Expériences</a>
+                <a href="#skills" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Compétences</a>
+                <a href="#projects" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Projets</a>
+                <a href="#contact" class="block px-4 py-2 text-gray-300 hover:bg-blue-900/20">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-20 text-white text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="mb-6">
+                <img src="./mouhamadou.JPEG" alt="MOUHAMADOU LAMINE DIOLA DIEBATE" class="w-32 h-32 rounded-full mx-auto border-4 border-blue-500 object-cover shadow-lg shadow-blue-500/50">
+            </div>
+            <h1 class="text-5xl md:text-6xl font-bold mb-2 bg-gradient-to-r from-blue-300 to-blue-500 bg-clip-text text-transparent">MOUHAMADOU LAMINE DIOLA DIEBATE</h1>
+            <p class="text-xl md:text-2xl mb-6 text-blue-200">Licence 2 - UNIPRO</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-600/50">Voir mes projets</a>
+                <a href="#contact" class="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded-lg font-semibold hover:bg-blue-900/20 transition">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="py-20 px-4 bg-slate-900/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center bg-gradient-to-r from-blue-400 to-blue-500 bg-clip-text text-transparent">À propos de moi</h2>
+            <p class="text-lg text-gray-300 mb-4 leading-relaxed">
+                Je suis un étudiant en Génie Informatique, actuellement en Licence 2 à l'UNIPRO. Passionné par les nouvelles technologies, je m'intéresse particulièrement au développement web et à la création de solutions innovantes.
+            </p>
+            <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                Mon parcours académique m'a permis d'acquérir des compétences solides en programmation, en développement frontend et backend, ainsi qu'en conception d'interfaces utilisateur modernes et performantes. Mon objectif est de devenir un développeur compétent et de contribuer à des projets ambitieux dans le domaine de l'informatique.
+            </p>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects" class="py-20 px-4 bg-slate-900/50">
+        <h2 class="text-4xl font-bold mb-12 text-center text-gray-100">Projets</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="project-card bg-slate-800/50 p-6 rounded-lg shadow-md text-center hover:shadow-lg">
+                <h3 class="font-bold text-lg mb-2 text-gray-100">Portfolio Personnel</h3>
+                <p class="text-gray-400">Création d'un portfolio personnel avec HTML, CSS et Tailwind CSS.</p>
+                <a href="#" class="text-blue-400 hover:underline">Voir le projet</a>
+            </div>
+            <div class="project-card bg-slate-800/50 p-6 rounded-lg shadow-md text-center hover:shadow-lg">
+                <h3 class="font-bold text-lg mb-2 text-gray-100">Application de Gestion</h3>
+                <p class="text-gray-400">Développement d'une application de gestion des tâches en JavaScript.</p>
+                <a href="#" class="text-blue-400 hover:underline">Voir le projet</a>
+            </div>
+            <div class="project-card bg-slate-800/50 p-6 rounded-lg shadow-md text-center hover:shadow-lg">
+                <h3 class="font-bold text-lg mb-2 text-gray-100">Analyse de Données</h3>
+                <p class="text-gray-400">Analyse de données avec Python et visualisation avec Matplotlib.</p>
+                <a href="#" class="text-blue-400 hover:underline">Voir le projet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="py-20 px-4 bg-slate-900/50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gray-100">Me Contacter</h2>
+            <form class="bg-slate-800/50 p-8 rounded-lg shadow-md">
+                <div class="mb-4">
+                    <label class="block text-gray-300 font-semibold mb-2">Nom</label>
+                    <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="Votre nom">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-300 font-semibold mb-2">Email</label>
+                    <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="votre@email.com">
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-300 font-semibold mb-2">Message</label>
+                    <textarea class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 h-32" placeholder="Votre message..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-2 rounded-lg hover:bg-blue-700 transition">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-gray-300 py-12 px-4 border-t border-blue-900/30">
+        <div class="max-w-4xl mx-auto text-center">
+            <p>&copy; 2026 Portfolio. Tous droits réservés. | Développé avec <span class="text-blue-400">❤</span> par MOUHAMADOU LAMINE DIOLA DIEBATE</p>
+        </div>
+    </footer>
+</body>
+</html>
